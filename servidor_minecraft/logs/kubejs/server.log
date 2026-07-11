@@ -1,0 +1,14 @@
+[22:39:19] [INIT] KubeJS 2001.6.5-build.16; MC 2001 forge
+[22:39:19] [INIT] Loaded plugins:
+[22:39:19] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgePlugin
+[22:39:19] [INIT] - dev.ftb.mods.ftbxmodcompat.ftbquests.kubejs.KubeJSIntegration
+[22:39:19] [INIT] - dev.ftb.mods.ftbxmodcompat.ftbchunks.kubejs.FTBChunksKubeJSPlugin
+[22:39:19] [INIT] - dev.ftb.mods.ftbxmodcompat.ftbteams.kubejs.FTBTeamsKubeJSPlugin
+[22:39:19] [INIT] - com.bobvarioa.kubejsarsnouveau.KubeJSArsNouveauPlugin
+[22:39:19] [INIT] - dev.latvian.mods.kubejs.create.KubeJSCreatePlugin
+[22:39:19] [INIT] - com.almostreliable.lootjs.kube.LootJSPlugin
+[22:39:19] [INFO] example.js#5: Hello, World! (Loaded server scripts)
+[22:39:19] [INFO] Loaded script server_scripts:example.js in 0.001 s
+[22:39:19] [INFO] Loaded 1/1 KubeJS server scripts in 0.019 s with 0 errors and 0 warnings
+[22:39:19] [INFO] Scripts loaded
+[22:39:40] [INFO] Server resource reload complete!

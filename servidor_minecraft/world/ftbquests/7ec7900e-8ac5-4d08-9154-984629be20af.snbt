@@ -1,0 +1,12 @@
+{
+	version: 1
+	uuid: "7ec7900e8ac54d089154984629be20af"
+	name: "Buabaya#7ec7900e"
+	lock: false
+	rewards_blocked: false
+	task_progress: { }
+	started: { }
+	completed: { }
+	claimed_rewards: { }
+	player_data: { }
+}
